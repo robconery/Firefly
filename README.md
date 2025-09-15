@@ -7,7 +7,7 @@
 ![The Build](https://github.com/robred4/Firefly/actions/workflows/build.yml/badge.svg)
 
 
-> 🌟 An elegant Active Record implementation for Firebase's Firestore
+> 🌟 An fantastic Active Record implementation for Firebase's Firestore
 
 ## ✨ Features
 
